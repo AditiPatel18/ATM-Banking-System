@@ -1,0 +1,12 @@
+target/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+data/bank_data.json
+*.class
+*.log
+.DS_Store
+dependency-reduced-pom.xml
+sources.txt
